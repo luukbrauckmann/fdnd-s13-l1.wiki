@@ -16,7 +16,7 @@ Voor het bouwen ga ik gebruik maken van NodeJS voor de runtime, SvelteKit framew
 
 ### Integreren
 
-Voor het integreren maak ik gebruik van Vercel. In Vercel koppel ik dit GitHub project aan het Vercel project. Vercel kan zo de deployment regelen
+Voor het integreren maak ik gebruik van Vercel. In Vercel koppel ik dit GitHub project aan het Vercel project. Vercel kan zo de deployment automatisch regelen, wanneer er een push wordt gedaan op de main branch.
 
 ## Afgerond
 
