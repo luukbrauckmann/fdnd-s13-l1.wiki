@@ -1,6 +1,5 @@
 <h1>Mijn visitekaartje</h1>
 
-
 [🏠 Start](./home)  
 
 ## 🔃 Development Life Cycle
