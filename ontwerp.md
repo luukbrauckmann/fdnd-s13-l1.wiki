@@ -5,3 +5,20 @@ Ik had een idee om een soort 60s style gang te maken met 2 schilderijen. Een por
 ## Schetsen
 
 Ik heb een paar schetsen gemaakt
+
+> Foto's moet ik nog toevoegen...
+
+## Figma
+
+### Achtergrond
+
+Ik heb in Figma een achtergrond gemaakt in een 60s patroon.
+
+<img src="https://github.com/luukbrauckmann/fdnd-s13-l1/assets/47314813/7c96b7ac-df50-4eb2-b11f-b95fdacfb731" height="320">
+
+## Lamp
+
+Ik heb een lamp ontworpen in Figma die ik ga gebruiken om aan en uit te zetten.
+
+<img src="https://github.com/luukbrauckmann/fdnd-s13-l1/assets/47314813/f17fdd9b-7b8a-4b67-b976-631b442b9432" height="320">
+
