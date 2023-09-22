@@ -8,7 +8,7 @@ Dit project wordt gebouwd in het framework Sveltekit. De content komt ui het CMS
 src/lib/prismicio.js %
 ```
 
-![image](https://github.com/luukbrauckmann/fdnd-s13-l1/assets/47314813/3e065a95-7608-4213-8d55-a31c4a0b5c59)
+![image](https://github.com/luukbrauckmann/fdnd-s13-l1/assets/47314813/55270e69-4ba1-48fd-a20a-3af07d15bfdc)
 
 ## Data fetch op de server
 
