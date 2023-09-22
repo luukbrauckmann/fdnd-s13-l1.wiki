@@ -14,8 +14,21 @@ export const client = prismic.createClient(repoName)
 
 ## Data fetch op de server
 
-```bash
+```js
 // src/routes/+page.server.js %
-```
 
-![image](https://github.com/luukbrauckmann/fdnd-s13-l1/assets/47314813/4a00d39f-c381-4edb-bcfa-894bb9fe9daf)
+import { client } from '$lib/prismicio';
+
+export const prerender = true;
+
+/** @type {import('./$types').PageServerLoad} */
+export async function load() {	
+  const { data } = await client.getSingle('main')
+
+  if (data) {
+    return { page: data }
+  }
+
+  throw error(404, 'Not found')
+}
+```
