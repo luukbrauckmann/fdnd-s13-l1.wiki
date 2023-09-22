@@ -55,3 +55,22 @@ export async function load() {
   <div>{@html prismic.asHTML(page.story)}</div>
 </article>
 ```
+
+## Dynamic lang
+
+```html
+<!-- src/app.html -->
+
+<html lang="%lang%">
+```
+
+```js
+// src/hooks.server.js
+
+/** @type {import('@sveltejs/kit').Handle} */
+export function handle({ event, resolve }) {
+  return resolve(event, {
+    transformPageChunk: ({ html }) => html.replace('%lang%', 'nl')
+  });
+}
+```
