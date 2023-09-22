@@ -36,7 +36,7 @@ export async function load() {
 ## Bestand waarin alles samen komt
 
 ```html
-<!-- src/routes/+page.svelte -->
+<!-- src/routes/+page.svelte % -->
 
 <script>
   import * as prismic from '@prismicio/client'
