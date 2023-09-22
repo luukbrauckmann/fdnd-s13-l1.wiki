@@ -4,11 +4,13 @@ Dit project wordt gebouwd in het framework Sveltekit. De content komt ui het CMS
 
 ## Connectie met Prismicio
 
-```bash
+```js
 // src/lib/prismicio.js %
-```
 
-![image](https://github.com/luukbrauckmann/fdnd-s13-l1/assets/47314813/55270e69-4ba1-48fd-a20a-3af07d15bfdc)
+import * as prismic from '@prismicio/client'
+const repoName = 'https://fdnd-s13-l1.cdn.prismic.io/api/v2'
+export const client = prismic.createClient(repoName)
+```
 
 ## Data fetch op de server
 
