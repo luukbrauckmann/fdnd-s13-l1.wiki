@@ -7,8 +7,7 @@
 [🔍 Analyse](./analyse)  
 [🎨 Ontwerp](./ontwerp)  
 [🏗️ Bouw](./bouw)  
-[🌍 Integratie](./integratie)  
-[🧪 Test](./test)  
+[🌍 Integratie](./integratie)
 
 ## 👥 Team
 
